@@ -1,0 +1,17 @@
+{
+  "name": "aphelion-kanban",
+  "version": "1.0.0",
+  "description": "Premium Glassmorphic Kanban & Task Management Dashboard Hub",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "author": "Shivangi <my8051107@gmail.com>",
+  "license": "MIT",
+  "dependencies": {
+    "cookie-parser": "^1.4.6",
+    "ejs": "^3.1.9",
+    "express": "^4.19.2"
+  }
+}
